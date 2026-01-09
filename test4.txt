@@ -1,0 +1,8 @@
+What you will Bring:
+5+ years experience in test automation development
+Demonstrated success in developing, enhancing, and maintaining test programs via scripting and one or more programming languages. (Scala, Javascript, Java, C#)
+Strong debugging skill in diagnosing test script failures
+Thorough knowledge of source control systems
+Good understanding of testing at scale, performance and software reliability
+Experienced in Open Source Automation Tools 
+Exposure to Cloud and Mobile automation

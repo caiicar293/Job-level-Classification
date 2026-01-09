@@ -1,0 +1,13 @@
+Required minimum Qualifications:
+
+
+Bachelor's, Master's or Ph.D. in Artificial Intelligence, Computer Science, Data Science, or related fields.
+3+ years of hands-on experience with deep learning models and neural networks, preferably working with Large Language models and Transformer
+Solid mathematical foundations and expertise in deep learning algorithms and neural networks, both training and inference.
+Excellent problem-solving, debugging, performance analysis, test design, and documentation skills.
+Strong understanding with the fundamentals of GPU architectures and and LLM hardware/ software infrastructures.
+Excellent programming skills in Python and experience with relevant libraries (PyTorch, HuggingFace, etc.).
+Experience with cloud platforms (ideally AWS), containerization technologies (Docker) and with deploying AI solutions in a cloud environment
+Excellent written and verbal communication skills, with the ability to work collaboratively in a fast-paced team environment and communicate complex ideas effectively.
+Previous research publications in deep learning or any tech field is a plus
+Fluent in English

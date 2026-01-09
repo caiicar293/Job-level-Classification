@@ -1,0 +1,13 @@
+Qualifications
+
+Bachelor's or Master’s degree in a quantitative field (Computer Science, Engineering, Data Science, or a related field).
+3+ years of experience in data science, software development, or generative AI.
+Experience in a similar role, with a track record of successfully driving workflow automation initiatives in a corporate environment.
+Familiarity with workflow automation platforms such as StackAI, n8n, or Zapier.
+Strong programming skills with proficiency in languages such as React, Next.js, TypeScript, CSS, Python.
+Experience developing agentic AI applications and integrating multi-step reasoning into enterprise workflows.
+Knowledge of data encryption, secure storage, and experience with authentication/authorization (OAuth, SSO, Active Directory) is preferred.
+Strong programming skills with proficiency in Python and experience building production applications.
+Hands-on experience building with LLMs (OpenAI, Anthropic, HuggingFace, Azure, etc.).
+Strong organizational skills and the ability to manage multiple priorities in a fast-paced and dynamic environment.
+

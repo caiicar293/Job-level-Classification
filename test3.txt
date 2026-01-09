@@ -1,0 +1,16 @@
+YOU ARE SOMEONE WITH:
+
+ 4+ years work experience with ML pipelines and ML-based Python development
+ Strong knowledge of general software engineering principles and practices
+ Expertise with RESTful APIs
+ Experienced building ML- and LLM-based recommendation systems
+ Experience designing and developing back-end components for low-latency and highly-scalable solutions
+ Working knowledge of ML Ops principles and CI/CD
+ Experience managing the machine learning algorithm lifecycle
+ Knowledge of ML-based application design principles
+ Experience with containers and related infrastructures, such as Docker and Kubernetes
+ Familiarity with native AWS tools
+ Strong optimization and debugging skills
+ Self-disciplined, motivated, eager to help, and most importantly, a thirst for continual learning
+ Effective communicator and collaborator, both within the immediate team and across other organizational units
+ Team spirit and a problem-solver mindset
