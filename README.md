@@ -6,6 +6,16 @@ It leverages the **FLAN-T5** model from Hugging Face for efficient, low-latency 
 
 ---
 
+## LLM Agent Design
+This project implements an LLM agent where:
+1. **Rules are provided as context** to the LLM (not hard-coded)
+2. **The LLM makes the final classification decision** based on extracted information
+3. **Robust error handling** accounts for LLM unpredictability and misclassifications
+
+Example of LLM reasoning: When given "4+ years", the LLM should output "Mid-level" based on the provided rules, but may occasionally produce unexpected outputs like "Science/Tech", demonstrating the need for comprehensive error handling.
+
+---
+
 ## 🚀 Features
 
 * **AI Extraction:** Uses Natural Language Processing (NLP) to pull specific data points from unstructured text.
@@ -13,6 +23,7 @@ It leverages the **FLAN-T5** model from Hugging Face for efficient, low-latency 
 * **Hardware Acceleration:** Automatically detects and utilizes GPU (CUDA) if available.
 * **Robust Error Handling:** Features multi-layer protection against empty files, missing files, and model inference timeouts.
 * **Comprehensive Testing:** Includes a full suite of unit tests with mocked AI pipelines to ensure reliability.
+
 
 ---
 
