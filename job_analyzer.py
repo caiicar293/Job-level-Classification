@@ -5,7 +5,15 @@ from transformers import pipeline, AutoTokenizer
 from typing import Dict, Optional
 
 # Setup logging
-logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+log_format = '%(asctime)s - %(levelname)s - %(message)s'
+logging.basicConfig(
+    level=logging.INFO,
+    format=log_format,
+    handlers=[
+        logging.FileHandler("analyzer_errors.log"), # Saves to file
+        logging.StreamHandler()                      # Also prints to screen
+    ]
+)
 logger = logging.getLogger(__name__)
 
 class JobAnalyzer:
@@ -43,6 +51,8 @@ class JobAnalyzer:
             
             # Determine level with fallback
             level = self._determine_level(details.get("experience", "Unknown"))
+            
+            
             
             return {
                 "experience": details.get("experience", "N/A"),
@@ -101,7 +111,7 @@ class JobAnalyzer:
 if __name__ == "__main__":
     # 1. Configuration (In production, use Environment Variables)
     MODEL_NAME = os.getenv("MODEL_ID", "google/flan-t5-base")
-    FILE_TO_PROCESS = "test7.txt"
+    FILE_TO_PROCESS = "test4.txt"
 
     # 2. Re-usable instance (Singleton-like pattern)
     analyzer = JobAnalyzer(model_id=MODEL_NAME)
