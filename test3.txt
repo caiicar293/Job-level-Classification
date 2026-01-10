@@ -1,4 +1,3 @@
-YOU ARE SOMEONE WITH:
 
  4+ years work experience with ML pipelines and ML-based Python development
  Strong knowledge of general software engineering principles and practices

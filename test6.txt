@@ -1,0 +1,8 @@
+Required minimum Qualifications:
+
+
+Minimum of Bachelor's degree in Computer Science, Artificial Intelligence, or a related field.
+Minimum of 5 years of experience in AI and Azure.
+Strong programming skills in languages such as Python or JavaScript.
+Build and maintain data pipelines and infrastructure to support model training, evaluation, and deployment.
+Proficient in Azure Cognitive Services (Language, Vision, Speech, Decision APIs), Azure Machine Learning, Azure Cognitive Search, and Azure Bot Services, with experience designing, deploying, and managing AI solutions within the Azure ecosystem.
