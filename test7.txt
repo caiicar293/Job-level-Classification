@@ -1,5 +1,5 @@
 Bachelor's or Master's degree in Computer Science, Engineering, Mathematics, Physics, or a related field
-At least 5 years of experience in software development, focusing on data-intensive applications
+At least five years of experience in software development, focusing on data-intensive applications
 Proficiency in multiple programming languages (JavaScript, Python, C#)
 Strong web development experience with UX design principles
 Experience with APIs, microservices architecture, distributed systems, messaging queues, and cloud-based deployments
